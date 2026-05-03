@@ -1,0 +1,9 @@
+.dashboard {
+  padding: 1rem;
+}
+
+.alert-card { border: 1px solid #eee; padding: 0.75rem; border-radius: 6px; }
+.stat-box { background: #f9f9f9; padding: 0.5rem; border-radius: 6px; }
+.gauge { height: 12px; background: #eee; border-radius: 6px; position: relative; }
+.gauge-fill { height: 100%; background: #4caf50; border-radius: 6px; }
+.gauge-label { position: absolute; right: 8px; top: -20px; font-size: 12px; }
